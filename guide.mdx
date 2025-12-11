@@ -1,0 +1,128 @@
+---
+title: Managing Your Documentation
+description: Comprehensive guide on organizing, editing, and maintaining project documentation within the platform.
+---
+
+## Overview
+
+You manage your project documentation efficiently by creating structured pages, organizing them with folders and tags, and leveraging collaboration tools. This guide walks you through essential workflows to keep your docs clear and up-to-date. Start with quick actions below to jump in.
+
+<Columns cols={3}>
+  <Card title="Create Pages" icon="file-plus" href="#">
+    Build new documentation pages with rich MDX content.
+  </Card>
+  <Card title="Organize Content" icon="folder" href="#organizing">
+    Use folders, tags, and search for easy navigation.
+  </Card>
+  <Card title="Collaborate" icon="users" href="#collaboration">
+    Share edits and track version history seamlessly.
+  </Card>
+</Columns>
+
+## Creating and Structuring Pages
+
+Follow these steps to create a new page and structure it properly.
+
+<Steps>
+  <Step title="Navigate to Pages" icon="search">
+    Open the sidebar and select the `Pages` section.
+  </Step>
+  <Step title="Add New Page" icon="plus">
+    Click `New Page` and enter a title like `api-reference.mdx`.
+  </Step>
+  <Step title="Add Frontmatter" icon="edit-3">
+    Insert YAML frontmatter at the top:
+
+    <CodeGroup tabs="MDX">
+      ```mdx
+      ---
+      title: API Reference
+      description: Endpoint documentation and examples.
+      ---
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Structure Content" icon="layout">
+    Use H2 headings (`##`), components like `<Callout>`, and code blocks for examples.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Always start pages with frontmatter and H2 headings. Avoid H1 (`#`) as the title comes from YAML.
+</Callout>
+
+## Organizing with Folders, Tags, and Search
+
+Keep your documentation navigable using multiple methods.
+
+<Tabs>
+  <Tab title="Folders" icon="folder">
+    Create nested folders for hierarchy.
+
+    ```bash
+    docs/
+    ├── guides/
+    │   └── quickstart.mdx
+    ├── api/
+    │   └── endpoints.mdx
+    └── changelog.mdx
+    ```
+
+    Drag pages between folders in the sidebar.
+  </Tab>
+  <Tab title="Tags" icon="tag">
+    Assign tags like `api`, `guide`, `breaking` for filtering.
+
+    <CodeGroup tabs="Frontmatter">
+      ```mdx
+      ---
+      title: Quickstart
+      tags: ["guide", "beginner"]
+      ---
+      ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Search" icon="search">
+    Use the global search bar to find pages by title, tag, or content. Filters narrow results by type or date.
+  </Tab>
+</Tabs>
+
+| Method   | Best For                  | Example Use Case              |
+|----------|---------------------------|-------------------------------|
+| Folders  | Hierarchical structure    | API > Endpoints > Users       |
+| Tags     | Cross-cutting concerns    | Filter all `security` pages   |
+| Search   | Quick lookups             | Find "authentication" content |
+
+## Collaboration and Version History
+
+Invite team members and track changes effectively.
+
+<Steps>
+  <Step title="Invite Collaborators" icon="user-plus">
+    Go to `Settings > Team` and add emails. Set roles: `Editor` or `Viewer`.
+  </Step>
+  <Step title="Review Changes" icon="git-branch">
+    Open a page, click `History` to see diffs and restore versions.
+  </Step>
+  <Step title="Merge Conflicts" icon="git-merge">
+    Resolve conflicts during simultaneous edits using the visual diff tool.
+  </Step>
+</Steps>
+
+<ExpandableGroup>
+  <Expandable title="Advanced Version Control" default-open="false">
+    Enable Git integration for full commit history:
+
+    ```
+    git add docs/guide.mdx
+    git commit -m "Update collaboration section"
+    git push origin main
+    ```
+
+    This syncs changes bidirectionally with your repo.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="success">
+  Regularly review version history to maintain accuracy. Use tags like `{["breaking"]}` in frontmatter for major updates.
+</Callout>

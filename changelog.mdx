@@ -1,0 +1,151 @@
+---
+title: Changelog
+description: Track the evolution of the Upendra Kumar Documentation platform with details on releases and updates.
+---
+
+## Overview
+
+Stay updated with the latest enhancements to Upendra Kumar Documentation. You access release notes here, organized by version. Each release delivers new features, performance improvements, and bug fixes to streamline your documentation workflow.
+
+<Columns cols={3}>
+  <Card title="Latest Release" icon="zap" href="#v1-2-0">
+    Discover new AI-assisted editing tools.
+  </Card>
+  <Card title="Previous Releases" icon="history" href="#v1-1-0">
+    Review recent improvements and fixes.
+  </Card>
+  <Card title="Contribute" icon="github" href="https://github.com/upendra-kumar/docs" target="_blank">
+    Report issues or submit pull requests.
+  </Card>
+</Columns>
+
+<Callout kind="info">
+  Subscribe to our RSS feed or GitHub notifications to receive instant alerts on new releases.
+</Callout>
+
+## Recent Releases
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added AI-powered content suggestions to generate documentation drafts from prompts.
+- Introduced real-time collaboration with live editing and comments.
+
+## Improvements
+
+- Enhanced search performance by `>50%` for large documentation sites.
+- Updated MDX rendering engine for better component support.
+
+## Bug Fixes
+
+- Fixed parsing errors with nested code blocks in custom components.
+- Resolved mobile responsiveness issues in navigation menus.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Integrated custom theming with support for brand colors like `#3B82F6`.
+- Added version pinning for stable documentation builds.
+
+## Bug Fixes
+
+- Corrected frontmatter YAML parsing failures caused by blank lines.
+- Patched security vulnerability in external image rendering.
+
+## Improvements
+
+- Optimized build times for sites with `>100` pages.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## Initial Release
+
+- Core MDX documentation engine with full component support.
+- Built-in preview server for local development.
+- GitHub integration for seamless deployment.
+
+## Breaking Changes
+
+- Migrated to new JSX parsing rules; update your custom components accordingly.
+
+</Update>
+
+## Upgrade Instructions
+
+Follow these steps to upgrade your Upendra Kumar Documentation instance to the latest version.
+
+<Steps>
+  <Step title="Backup Your Site" icon="database">
+    Create a full backup of your repository.
+
+    ```bash
+    git clone your-repo docs-backup
+    ```
+  </Step>
+  <Step title="Update Dependencies" icon="package">
+    Install the latest package version.
+
+    <Tabs>
+      <Tab title="npm" icon="npm">
+        ```bash
+        npm install upendra-docs@latest
+        ```
+      </Tab>
+      <Tab title="yarn" icon="yarn">
+        ```bash
+        yarn add upendra-docs@latest
+        ```
+      </Tab>
+    </Tabs>
+  </Step>
+  <Step title="Rebuild and Deploy" icon="rocket">
+    Rebuild your site and push changes.
+
+    ```bash
+    npm run build
+    git push origin main
+    ```
+  </Step>
+</Steps>
+
+## Example Code Changes
+
+Review key code updates from recent releases using these examples.
+
+<CodeGroup tabs="Before (v1.0),After (v1.2)">
+  ```javascript
+  // Legacy config with parsing issues
+  const config = {
+    theme: { color: '#3B82F6' }
+  };
+  ```
+  ```javascript
+  // Updated config with validation
+  const config = {
+    theme: { primary: '#3B82F6' },
+    validateFrontmatter: true
+  };
+  ```
+</CodeGroup>
+
+<Expandable title="Full Migration Guide" default-open="false">
+
+For sites with custom components, run the migration script:
+
+```bash
+npx upendra-docs migrate
+```
+
+This updates deprecated syntax like raw `{variable}` references to escaped backticks.
+
+</Expandable>
+
+## Stay Informed
+
+Enable notifications on our [GitHub repository](https://github.com/upendra-kumar/docs) to track future updates. You contribute by opening issues or pull requests for features you need.

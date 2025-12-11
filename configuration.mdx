@@ -1,0 +1,133 @@
+---
+title: Space Configuration
+description: Learn how to customize your documentation space, including branding and permissions, to match your project's needs.
+---
+
+## Overview
+
+Customize your Upendra Kumar Documentation space to reflect your project's identity. Set brand colors like `#3B82F6`, manage user permissions, and configure advanced settings. These options help you control access and appearance directly from the dashboard.
+
+<Columns cols={3}>
+  <Card title="Brand Colors" icon="palette" href="#brand-colors">
+    Apply custom themes and logos.
+  </Card>
+  <Card title="User Permissions" icon="shield" href="#permissions">
+    Control who can edit and view content.
+  </Card>
+  <Card title="Custom Settings" icon="settings" href="#custom-settings">
+    Fine-tune navigation and features.
+  </Card>
+</Columns>
+
+## Setting Brand Colors and Themes
+
+Update your space's appearance to match your brand. Start by navigating to the space settings in the dashboard.
+
+<Steps>
+  <Step title="Access Settings" icon="settings">
+    Click your profile icon, then select **Space Settings**.
+  </Step>
+  <Step title="Update Brand Color" icon="palette">
+    Enter your hex code, such as `#3B82F6` for Upendra Kumar Documentation.
+  </Step>
+  <Step title="Apply Theme" icon="save">
+    Preview changes and click **Save**. The theme updates across all pages.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use a color picker tool to ensure your hex code starts with `#` and uses six characters, like `#3B82F6`.
+</Callout>
+
+Configure themes via API for automation.
+
+<CodeGroup tabs="JSON,YAML">
+  ```json
+  {
+    "brandColor": "#3B82F6",
+    "logoUrl": "https://your-domain.com/logo.png",
+    "theme": "light"
+  }
+  ```
+  ```yaml
+  brandColor: "#3B82F6"
+  logoUrl: "https://your-domain.com/logo.png"
+  theme: light
+  ```
+</CodeGroup>
+
+## Managing User Permissions
+
+Define roles to secure your documentation. Admins manage everything, while viewers read only.
+
+| Role       | Can Edit | Can Publish | Can Invite Users |
+|------------|----------|-------------|------------------|
+| Admin      | Yes      | Yes         | Yes              |
+| Editor     | Yes      | No          | No               |
+| Viewer     | No       | No          | No               |
+
+<Tabs>
+  <Tab title="Add Admin" icon="user-plus">
+    In space settings, search for a user email and assign **Admin** role.
+  </Tab>
+  <Tab title="Bulk Permissions" icon="users">
+    Upload a CSV file with columns: `email,role`.
+
+    ```csv
+    email,role
+    user1@example.com,Admin
+    user2@example.com,Editor
+    ```
+  </Tab>
+  <Tab title="Audit Logs" icon="file-text">
+    Review changes under **Permissions > Logs**.
+  </Tab>
+</Tabs>
+
+<Callout kind="alert">
+  Revoke access immediately for departing team members to prevent unauthorized edits.
+</Callout>
+
+## Configuring Custom Settings
+
+Tailor navigation and features for your team.
+
+<Expandable title="Advanced Navigation" default-open="false">
+
+Enable custom sidebars by editing the config file.
+
+```javascript
+const config = {
+  sidebar: {
+    collapsed: false,
+    customLinks: [
+      { title: "API Docs", href: "/api" },
+      { title: "Support", href: "/support" }
+    ]
+  }
+};
+```
+
+</Expandable>
+
+<ExpandableGroup>
+  <Expandable title="SEO Settings">
+    Set meta title and description per page.
+
+    ```json
+    {
+      "metaTitle": "Upendra Kumar Documentation",
+      "metaDescription": "Project docs with custom branding."
+    }
+    ```
+  </Expandable>
+  <Expandable title="Analytics Integration">
+    Add your tracking ID.
+
+    <ParamField query="ga-id" param-type="string" required="true">
+      Google Analytics ID, like `G-XXXXXXXXXX`.
+    </ParamField>
+  </Expandable>
+</ExpandableGroup>
+
+These configurations ensure your space aligns with project needs. Test changes in preview mode before publishing.

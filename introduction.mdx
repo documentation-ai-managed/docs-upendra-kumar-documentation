@@ -1,0 +1,103 @@
+---
+title: Welcome to Upendra Kumar Documentation
+description: An overview of Upendra Kumar's documentation platform, designed as a default space for organizing and managing project documentation.
+---
+
+## Overview
+
+Welcome to Upendra Kumar Documentation, your centralized platform for creating, organizing, and sharing project documentation. You gain a flexible space to build comprehensive guides, API references, and tutorials using MDX-powered pages. This default documentation site scales with your projects, supporting version control, search, and collaborative editing.
+
+## Key Benefits
+
+You benefit from streamlined project management through intuitive features designed for teams and individuals.
+
+<Columns cols={3}>
+  <Card title="Centralized Organization" icon="folder" href="/docs/organization">
+    Group all your docs in one place. Use folders, tags, and search to find content quickly.
+  </Card>
+  <Card title="Rich MDX Components" icon="code" href="/docs/components">
+    Embed interactive elements like tabs, steps, and code examples directly in your pages.
+  </Card>
+  <Card title="Collaboration Ready" icon="users" href="/docs/collaboration">
+    Share, review, and version docs with Git integration for seamless teamwork.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Customize your site with brand colors like `#3B82F6` for a professional look.
+</Callout>
+
+## Getting Started
+
+Follow these steps to set up your first documentation project.
+
+<Steps>
+  <Step title="Create Your Site" icon="rocket">
+    Initialize a new repository and add your first `{introduction.mdx}` file with YAML frontmatter.
+  </Step>
+  <Step title="Add Content" icon="edit-3">
+    Write pages using markdown and MDX components. Start with H2 headings and embed code blocks.
+  </Step>
+  <Step title="Preview Locally" icon="monitor">
+    Run your dev server to see live previews.
+
+````bash
+npm install
+npm run dev
+````
+
+  </Step>
+  <Step title="Deploy" icon="upload-cloud">
+    Push to your hosting provider for instant live documentation.
+  </Step>
+</Steps>
+
+## Explore Resources by User Type
+
+Choose resources tailored to your role.
+
+<Tabs>
+  <Tab title="Developers" icon="code">
+    Build API docs with `<ParamField>` and `<Request>` components.
+
+    <CodeGroup tabs="JavaScript,Python">
+```javascript
+// Fetch project docs
+const response = await fetch('https://api.example.com/docs');
+const docs = await response.json();
+```
+```python
+import requests
+response = requests.get('https://api.example.com/docs')
+docs = response.json()
+```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Project Managers" icon="bar-chart">
+    Track documentation progress with version tags and changelogs using `<Update>` components.
+  </Tab>
+  <Tab title="Teams" icon="users">
+    Set up collaborative workflows with shared editing and review tools.
+  </Tab>
+</Tabs>
+
+<ExpandableGroup>
+  <Expandable title="Advanced Customization" default-open="false">
+    Integrate custom themes by editing your config file.
+
+    | Feature       | Description                  |
+    |---------------|------------------------------|
+    | Custom CSS    | Override styles with your brand |
+    | Navigation    | Build dynamic sidebars       |
+    | Search        | Enable full-text indexing    |
+
+    Use environment variables like `{DOCS_API_KEY}` for secure integrations.
+  </Expandable>
+  <Expandable title="FAQ">
+    **How do I add a new page?**  
+    Create a `.mdx` file in your docs folder and link it in navigation.
+
+    **Can I use custom domains?**  
+    Yes, configure your hosting provider to point to your site.
+  </Expandable>
+</ExpandableGroup>

@@ -1,0 +1,123 @@
+---
+title: Quickstart Guide
+description: Rapid setup instructions to begin using your documentation space effectively from the first login.
+---
+
+## Get Started in Minutes
+
+You begin using Upendra Kumar Documentation right away with these streamlined steps. This guide walks you through account creation, your first document, and key navigation. Within five minutes, you publish your initial page.
+
+<Callout kind="tip">
+  Bookmark your dashboard after login for quick access to all projects.
+</Callout>
+
+## Step 1: Create Account and Log In
+
+Follow these steps to set up your account securely.
+
+<Steps>
+  <Step title="Visit the Site" icon="globe">
+    Open your browser and navigate to the Upendra Kumar Documentation homepage at `https://docs.upendra.io`.
+  </Step>
+  <Step title="Sign Up" icon="user-plus">
+    Click the **Sign Up** button. Enter your email, create a strong password, and verify your account via the confirmation email.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the login page, enter your credentials, and access your dashboard. Enable two-factor authentication for added security.
+  </Step>
+</Steps>
+
+## Step 2: Create Your First Document
+
+Build and publish a document using the intuitive editor.
+
+<Steps>
+  <Step title="New Document" icon="plus">
+    From the dashboard, select **New Document**. Choose a title like "My Project Overview" and select MDX format.
+  </Step>
+  <Step title="Add Content" icon="edit-3">
+    Use the editor to write markdown. Add headings, lists, and components.
+  </Step>
+  <Step title="Preview and Publish" icon="eye">
+    Click **Preview** to view live rendering, then **Publish** to make it live.
+  </Step>
+</Steps>
+
+Here's a sample MDX snippet to start with:
+
+<CodeGroup tabs="MDX,Markdown">
+```mdx
+---
+title: My First Page
+description: Welcome to my docs.
+---
+
+## Hello World
+
+This is your first document!
+```
+```markdown
+# Hello World
+
+This is basic markdown content.
+```
+</CodeGroup>
+
+## Interface Navigation Tour
+
+Explore the main interface elements efficiently.
+
+<Columns cols={3}>
+  <Card title="Sidebar" icon="menu" href="#">
+    Access projects, search docs, and manage settings from the left sidebar.
+  </Card>
+  <Card title="Editor Toolbar" icon="edit" href="#">
+    Format text, insert components, and toggle preview modes quickly.
+  </Card>
+  <Card title="Preview Pane" icon="monitor">
+    See real-time rendering with device emulation for responsive checks.
+  </Card>
+</Columns>
+
+<Tabs>
+  <Tab title="Desktop" icon="monitor">
+    Use the full editor split view. Drag to resize panes. Keyboard shortcuts: `Ctrl+S` to save, `Ctrl+P` for preview.
+  </Tab>
+  <Tab title="Mobile" icon="smartphone">
+    Tap the menu icon for navigation. Pinch to zoom in editor. Optimized touch controls for on-the-go edits.
+  </Tab>
+</Tabs>
+
+```mermaid
+graph TD
+    A[Login] --> B[Dashboard]
+    B --> C[New Doc]
+    C --> D[Edit]
+    D --> E[Preview]
+    E --> F[Publish]
+```
+
+## Next Steps
+
+<Expandable title="Advanced Features" default-open="false">
+
+Dive deeper with custom themes using brand color `#3B82F6`, API integrations, or team collaboration.
+
+For example, embed code with syntax highlighting:
+
+````jsx
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+console.log('Hello, Docs!');
+```
+```python
+print('Hello, Docs!')
+```
+</CodeGroup>
+````
+
+</Expandable>
+
+<Callout kind="info">
+  Need help? Check the search bar or contact support via the footer link.
+</Callout>
